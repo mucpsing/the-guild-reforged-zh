@@ -1,0 +1,31 @@
+//Table File (c) 2004 4head studios
+//Modified by RUNEFORGE Game Studio
+
+Table Description:
+"id" INT -1 |"filename" STRING  0 |"modes" INT  0 |"name" STRING  0 |"maxplayers" INT  0 |"multiplayer" INT  0 |"lordship" STRING  0 |
+
+Data:
+
+1   "fichtenhain"   0   "fichtenhain"   12   3   "germany"   |
+2   "bingenheim"   0   "bingenheim"   12   3   "germany"   |
+3   "weilerthal"   0   "weilerthal"   12   3   "germany"   |
+4   "Novaesium"   0   "Novaesium"   12   3   "germany"   |
+5   "mountainmap" 0 "mountainmap" 6 3  "austria"  |
+6   "mountainmap_2c" 0 "mountainmap_2c" 4 3  "austria"  |
+7   "dracula"   0   "dracula"   2   3   "hungary"   |
+8   "herzogenfurt"   0   "Herzogenfurt"   4   3   "dragenthal"   |
+9   "dragenthal"   0   "Dragenthal"   6   3   "dragenthal"   |
+10   "hanse"        0   "Hanse"        12  3   "hansa"  | 
+11  "danzig"   0   "Danzig"   6   3   "hansa"   |
+12  "Britain"   0   "Britain"   4   3   "england"   |
+13   "Northsea"   0   "Northsea"   8   3   "hansa"   |
+14   "vienna"   0   "vienna"   12   3   "austria"   |
+15   "calenberg"   0   "Calenberg"   12   3   "austria"   |
+16   "hannover"   0   "Hannover"   8   3   "germany"   |
+17   "duel"   0   "Duel"   2   3   "germany"   |
+18   "nottingham_capital"   0   "Nottingham_Capital"   12   3   "england"   |
+19   "augsburg"   0   "South_Germany"   12   3   "germany"   |
+20   "augsburg_3s"   0   "South_Germany_3s"   16   3   "germany"   |
+21   "lyon_3s"   0   "France_3s"   16   3   "france"   |
+22   "lyon"   0   "France"   12   3   "france"   |
+

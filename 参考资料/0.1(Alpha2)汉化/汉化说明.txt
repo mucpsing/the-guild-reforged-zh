@@ -1,0 +1,10 @@
+这是给 MegaModPack-Reforged 用的汉化, 
+但同样对原版词汇进行了一些修复, 比如石材桌面->石制陀螺,乳霜派->奶油派, 还有一些占位符没写对导致游戏内直接显示%xx的地方, 
+我没玩到后面所以也有可能有些地方没验证到.
+
+已知问题:
+求爱和行会大师列表中文名无法显示
+只修复了会议投票的"@L"中文名无法显示, 把Scripts也替换了就好了
+
+
+Mod地址:https://gitlab.com/fajeth-modpack/megamodpack-reforgeds

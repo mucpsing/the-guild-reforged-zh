@@ -1,0 +1,17 @@
+[project]
+name = "2-Reforged"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "cpasion-office-win10", email = "373704015@qq.com"},
+]
+dependencies = [
+    "openai>=2.14.0",
+]
+requires-python = "==3.10.*"
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
